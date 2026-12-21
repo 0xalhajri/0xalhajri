@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Meshaal Alhajri
 
-<!--
-**0xalhajri/0xalhajri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer working with **C**, **C++**, **C#**, and **Python**.
 
-Here are some ideas to get you started:
+### Languages & Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,py,git,github,vscode" alt="Languages and Tools" />
+</p>
+
+### Contact
+
+- Discord: `9y_d`
+- Instagram: [@malhajr411](https://instagram.com/malhajr411)
